@@ -10,6 +10,8 @@
   "dependencies": {
     "express": "^4.21.2",
     "openai": "^5.12.2",
-    "cors": "^2.8.5"
+    "cors": "^2.8.5",
+    "multer": "^2.0.2"
   }
 }
+
